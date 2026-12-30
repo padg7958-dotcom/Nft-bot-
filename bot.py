@@ -48,7 +48,7 @@ async def get_getgems_floor(collection_address: str) -> float:
     }
     """
     try:
-    async def init_db():
+     async def init_db():
             async with session.post(url, json={"query": query, "variables": {"address": collection_address}}) as resp:
                 if resp.status == 200:
                     data = await resp.json()
