@@ -23,8 +23,8 @@ from aiogram.types import (
 )
 
 # ================= КОНФІГУРАЦІЯ =================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-ADMIN_IDS = [123456789]  # Вкажіть ваш Telegram ID (число)
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9244195640:AAE1eK1NiWPRZmtxI9WT6X1JrQFZCv1ezcw")
+ADMIN_IDS = [9148849677]  # Вкажіть ваш Telegram ID (число)
 SUPPORT_USERNAME = "@ahyutelen"
 DB_PATH = "bot_database.db"
 GETGEMS_GRAPHQL_URL = "https://api.getgems.io/graphql"
