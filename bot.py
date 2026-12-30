@@ -6,8 +6,8 @@ import aiohttp
 import aiosqlite
 import asyncio
 
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
-ADMIN_IDS = [123456789]
+BOT_TOKEN = "9244195640:AAE1eK1NiWPRZmtxI9WT6X1JrQFZCv1ezcw"
+ADMIN_IDS = [9148849677]
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
